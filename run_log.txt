@@ -16860,3 +16860,46 @@
 [2027-01-01 21:35:33] Checking:Testing-https://en.wikipedia.org/wiki/Special:RecentChanges?hidebots=1&hidecategorization=1&hideWikibase=1&limit=50&days=1&urlversion=2 
 [2027-01-01 21:35:34]   -> CHANGE DETECTED 
 [2027-01-01 21:35:35] Telegram notification sent. 
+[2027-01-02 04:47:23] Checking:IIT Goa-https://iitgoa.ac.in/faculty-position/ 
+[2027-01-02 04:47:26]   -> no change 
+[2027-01-02 04:47:27] Checking:IIT Jammu-https://iitjammu.ac.in/faculty-search-cum-selection 
+[2027-01-02 04:47:28]   -> no change 
+[2027-01-02 04:47:29] Checking:IIT Dharwad-https://www.iitdh.ac.in/faculty-recruitment 
+[2027-01-02 04:47:31]   -> no change 
+[2027-01-02 04:47:32] Checking:IIT (ISM) Dhanbad-https://www.iitism.ac.in/faculty-positions 
+[2027-01-02 04:47:34]   -> no change 
+[2027-01-02 04:47:35] Checking:IIT Tirupati-https://www.iittp.ac.in/facultyrecruitment 
+[2027-01-02 04:47:36]   -> no change 
+[2027-01-02 04:47:37] Checking:IIT Palakkad-https://facap.iitpkd.ac.in/ 
+[2027-01-02 04:47:39]   -> no change 
+[2027-01-02 04:47:40] Checking:IIT Mandi-https://iitmandi.ac.in/recruitments/teaching 
+[2027-01-02 04:47:41]   -> no change 
+[2027-01-02 04:47:42] Checking:IIT Indore-https://www3.iiti.ac.in/recruitments/faculty-positions 
+[2027-01-02 04:47:43]   -> no change 
+[2027-01-02 04:47:44] Checking:IIT Ropar-https://www.iitrpr.ac.in/faculty-positions 
+[2027-01-02 04:47:45]   -> no change 
+[2027-01-02 04:47:46] Checking:IIT Patna-https://www.iitp.ac.in/notices 
+[2027-01-02 04:47:49]   -> no change 
+[2027-01-02 04:47:50] Checking:IIT Jodhpur-https://erponline.iitj.ac.in/Jobs/auth/facapps.htm 
+[2027-01-02 04:47:51]   -> no change 
+[2027-01-02 04:47:52] Checking:IIT Hyderabad-https://iith.ac.in/careers/ 
+[2027-01-02 04:47:54]   -> no change 
+[2027-01-02 04:47:55] Checking:IIT Gandhinagar-https://iitgn.ac.in/careers/faculty-rolling 
+[2027-01-02 04:47:56]   -> no change 
+[2027-01-02 04:47:57] Checking:IIT Bhubaneswar-https://www.iitbbs.ac.in/index.php/faculty-affairs/faculty-recruitment/ 
+[2027-01-02 04:48:02]   -> no change 
+[2027-01-02 04:48:03] Checking:IIT Roorkee-https://iitr.ac.in/Careers/Faculty%20Positions/index.html 
+[2027-01-02 04:48:04]   -> no change 
+[2027-01-02 04:48:05] Checking:IIT Guwahati-https://iitg.ac.in/iitg_page_details?page=61/fac_rec 
+[2027-01-02 04:48:07]   -> no change 
+[2027-01-02 04:48:08] Checking:IIT Delhi-https://home.iitd.ac.in/jobs-iitd/index.php 
+[2027-01-02 04:48:10]   -> no change 
+[2027-01-02 04:48:11] Checking:IIT Kanpur-https://iitk.ac.in/eco/faculty-recruitment 
+[2027-01-02 04:48:13]   -> no change 
+[2027-01-02 04:48:14] Checking:IIT Madras-https://facapp.iitm.ac.in/ 
+[2027-01-02 04:48:16]   -> CHANGE DETECTED 
+[2027-01-02 04:48:17] Checking:IIT Kharagpur-https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm 
+[2027-01-02 04:48:18]   -> no change 
+[2027-01-02 04:48:19] Checking:Testing-https://en.wikipedia.org/wiki/Special:RecentChanges?hidebots=1&hidecategorization=1&hideWikibase=1&limit=50&days=1&urlversion=2 
+[2027-01-02 04:48:19]   -> CHANGE DETECTED 
+[2027-01-02 04:48:21] Telegram notification sent. 
